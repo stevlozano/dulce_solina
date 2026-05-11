@@ -290,6 +290,12 @@ tr:hover td {
     justify-content: center;
     width: 40px;
     height: 40px;
+    outline: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.mobile-nav a:focus {
+    outline: none;
 }
 
 .mobile-nav a:hover,
